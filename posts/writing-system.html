@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我如何搭建一个不折腾的写作系统 — 一页</title>
+  <meta name="description" content="一个文件夹、一个编辑器、一条命令。把工具减到最少，把注意力还给文字本身。">
+  <meta name="author" content="csy265">
+  <meta name="theme-color" content="#f5f0e6">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("yiyue-theme");
+        if (!t) {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="一页 · 首页">
+        <span class="brand-mark" aria-hidden="true">一</span>
+        <span>
+          <span class="brand-name">一页</span>
+          <span class="brand-sub">One Page Journal</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="nav-link" href="../index.html#writing">文章</a>
+        <a class="nav-link" href="../about.html">关于</a>
+        <a class="nav-link" href="https://github.com/csy265" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="wrap article-header">
+        <div class="post-kicker">
+          <span>技术</span><span class="dot"></span><span class="muted">Tools</span>
+        </div>
+        <h1 class="article-title">我如何搭建一个<br>不折腾的写作系统</h1>
+        <p class="article-subtitle">一个文件夹、一个编辑器、一条命令。把工具减到最少，把注意力还给文字本身。</p>
+        <div class="article-meta">
+          <span>2026 年 11 月 9 日</span>
+          <span>8 分钟阅读</span>
+          <span>csy265</span>
+        </div>
+      </header>
+
+      <div class="article-cover cover-code">
+        <span class="cover-label"><span>技术 / 02</span><span>Writing System</span></span>
+        <span class="cover-glyph" aria-hidden="true">写</span>
+      </div>
+
+      <div class="article-body prose">
+        <p>
+          写作最大的阻力从来不是「没灵感」，而是打开电脑之后那七八个需要先做的决定：用哪个软件、存到哪个文件夹、标题叫什么、封面配哪张图、发到哪个平台、要不要同步到公众号。每一个决定都不难，但它们加在一起，足以让一个本来只想写五百字的人，最后花了半小时整理工具栏。
+        </p>
+        <p>
+          我花了大概两年时间，才把这件事想明白：<strong>写作系统应该消失在写作里。</strong> 它不该是一个需要维护的项目，而应该像一支放在桌角的笔，拿起来就能用。
+        </p>
+
+        <h2>我试过的三种「完美系统」</h2>
+        <p>
+          第一种是全能型笔记软件。我建了十几个笔记本、几十个标签，设计了复杂的归档规则。结果每次写作前都要先想「这篇应该放哪」，写完后又花时间调整格式。系统越来越漂亮，文章越来越少。
+        </p>
+        <p>
+          第二种是自动化流水线。我用脚本把 Markdown 自动转换成网页、自动生成封面、自动同步到三个平台。它确实很酷，但每换一次电脑、每升级一次依赖，就要修半天。有次一个图片路径的 bug 让我整晚没写成一个字。
+        </p>
+        <p>
+          第三种是「什么都不用」。直接用社交平台的长文编辑器写。门槛最低，但文章不属于我，排版不受控，想搬走的时候才发现连原文都导不完整。
+        </p>
+
+        <h2>现在的系统：一个文件夹 + 一个快捷键</h2>
+        <p>
+          最终留下的方案简单到有点无聊。所有文章都是纯文本 Markdown，放在同一个文件夹里，用系统自带的编辑器或者任意一个顺手的 Markdown 编辑器打开。没有数据库，没有同步盘，没有插件。
+        </p>
+        <pre><code>posts/
+├── 2026-11-18-slow-life.md
+├── 2026-11-09-writing-system.md
+├── 2026-10-27-city-walk.md
+└── 2026-10-12-little-prince.md</code></pre>
+        <p>
+          文件名就是元数据：日期、标题，按时间自然排序。不建子文件夹，不打标签，不写 front matter。需要找文章的时候，用文件名搜索；需要分类的时候，在文章开头写一行「分类：生活」。
+        </p>
+        <p>
+          新建文章只用一个快捷键：编辑器里绑定一条命令，自动以今天的日期和「未命名」生成文件。从想到一个题目，到光标停在第一行，大约两秒。
+        </p>
+
+        <h2>三条规则</h2>
+        <p>
+          <strong>第一，草稿不命名。</strong> 写完之前，标题永远是「未命名」。命名是一种承诺，而承诺太早会让人反复修改开头，最后什么都没写完。
+        </p>
+        <p>
+          <strong>第二，发布前只改一遍。</strong> 写完之后放一晚，第二天从头到尾读一次，改掉错别字和啰嗦的句子，然后发布。不追求完美，不反复推翻结构。文章是某个时刻的记录，不是需要打磨一辈子的作品。
+        </p>
+        <p>
+          <strong>第三，工具不参与创作。</strong> 写作时只开编辑器，浏览器、聊天软件、素材库全部关掉。需要查资料就先把问题写在括号里，写完再统一查。让写作和研究会话分开，是对注意力最基本的保护。
+        </p>
+
+        <blockquote>
+          <p>好的系统不是让你做更多，而是让你在想做的时候，少做一点准备。</p>
+        </blockquote>
+
+        <h2>发布：一条命令</h2>
+        <p>
+          这个博客是纯静态站点，托管在 GitHub Pages 上。写完文章后，我只需要运行一条命令：
+        </p>
+        <pre><code>./publish.sh "把生活调成 0.75 倍速"</code></pre>
+        <p>
+          脚本会做四件事：把 Markdown 转成 HTML、套用统一模板、更新首页的文章列表、提交并推送。整个过程不到十秒，不需要打开浏览器，也不需要登录任何后台。
+        </p>
+        <p>
+          这套系统最让我满意的地方，是它的「无聊」。没有需要维护的数据库，没有会过期的 API，没有需要续费的服务。十年后，这些纯文本文件依然能被任何一台电脑打开。
+        </p>
+        <div class="note">
+          <strong>Note</strong>
+          如果你也想搭一个类似的博客，最简单的路径是：GitHub 建仓库 → 上传静态 HTML → 在 Settings 里开启 Pages。不需要框架，不需要构建，也不需要域名。先让它跑起来，再慢慢改。
+        </div>
+        <p>
+          工具的意义，是让人忘记工具。写作也是。
+        </p>
+      </div>
+
+      <div class="article-end">
+        <span>写于 中国 · 2026 年秋</span>
+        <button class="share-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.07 0l2.12-2.12a5 5 0 0 0-7.07-7.07L10.7 5.22"></path>
+            <path d="M14 11a5 5 0 0 0-7.07 0L4.8 13.12a5 5 0 0 0 7.07 7.07l1.42-1.42"></path>
+          </svg>
+          <span class="share-label">复制文章链接</span>
+        </button>
+      </div>
+    </article>
+
+    <nav class="post-nav" aria-label="文章导航">
+      <a href="slow-life.html">
+        <span class="nav-label">← 上一篇</span>
+        <span class="nav-title">把生活调成 0.75 倍速</span>
+      </a>
+      <a class="next" href="city-walk.html">
+        <span class="nav-label">下一篇 →</span>
+        <span class="nav-title">在城市的缝隙里散步</span>
+      </a>
+    </nav>
+
+    <div class="back-row">
+      <a class="back-link" href="../index.html#writing">← 返回所有文章</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-mark" aria-hidden="true">一页</div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> csy265 · 在安静处写字</p>
+        <p>由 <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a> 托管</p>
+        <a class="to-top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js" defer></script>
+</body>
+</html>

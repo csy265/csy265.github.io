@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一页 — csy265的个人博客</title>
+  <meta name="description" content="csy265的个人博客：写代码，也写生活。记录技术、阅读与日常里值得慢下来的瞬间。">
+  <meta name="author" content="csy265">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="一页 — csy265的个人博客">
+  <meta property="og:description" content="写代码，也写生活。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("yiyue-theme");
+        if (!t) {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="一页 · 首页">
+        <span class="brand-mark" aria-hidden="true">一</span>
+        <span>
+          <span class="brand-name">一页</span>
+          <span class="brand-sub">One Page Journal</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="nav-link is-active" href="#writing">文章</a>
+        <a class="nav-link" href="about.html">关于</a>
+        <a class="nav-link" href="https://github.com/csy265" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal Notes · Est. 2024</p>
+        <h1>
+          <span class="hero-line">写代码，</span>
+          <span class="hero-line hero-line-accent">也写生活。</span>
+        </h1>
+        <p class="hero-intro">在这里记录技术、阅读，以及日常里那些值得慢下来的瞬间。</p>
+        <div class="hero-meta">
+          <span>中国</span>
+          <span>开发者 / 写作者</span>
+          <span>每周更新</span>
+        </div>
+      </div>
+
+      <aside class="hero-side" aria-label="作者近况">
+        <div class="portrait-card">
+          <figure class="portrait-frame">
+            <img src="assets/avatar.png" alt="csy265的头像" width="480" height="600">
+          </figure>
+          <div class="portrait-caption">
+            <strong>csy265</strong>
+            <span>Since 2024</span>
+          </div>
+          <div class="now-block">
+            <p class="now-label">Now</p>
+            <ul>
+              <li>在写一本关于散步的小册子</li>
+              <li>重读《小王子》</li>
+              <li>学着把咖啡冲得更好喝</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Selected</p>
+            <h2>最近在写</h2>
+          </div>
+          <p class="section-note">不追热点，只写那些过一阵子还想回头看看的东西。</p>
+        </div>
+
+        <article class="featured reveal">
+          <a class="featured-cover" href="posts/writing-system.html" aria-label="阅读《我如何搭建一个不折腾的写作系统》">
+            <span class="cover-label"><span>Essay / 02</span><span>2026.11</span></span>
+            <span class="cover-glyph" aria-hidden="true">写</span>
+            <span class="cover-foot">8 分钟阅读</span>
+          </a>
+          <div class="featured-body">
+            <div class="post-kicker">
+              <span>技术</span>
+              <span class="dot"></span>
+              <span class="muted">2026 年 11 月 9 日</span>
+            </div>
+            <h3><a href="posts/writing-system.html">我如何搭建一个不折腾的写作系统</a></h3>
+            <p class="featured-excerpt">
+              写作最大的阻力从来不是「没灵感」，而是打开电脑之后那七八个需要先做的决定。这篇记录我怎样把工具减到最少，让「想写」到「在写」之间只隔一次点击。
+            </p>
+            <div class="post-meta">
+              <span>写作系统</span>
+              <span>工具</span>
+              <span>8 分钟</span>
+            </div>
+            <a class="read-link" href="posts/writing-system.html">
+              阅读全文
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="writing">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Archive</p>
+            <h2>所有文章</h2>
+          </div>
+          <p class="section-note">按心情筛选，或者干脆从头读到尾。</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="按分类筛选文章">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" type="button" data-filter="生活" aria-pressed="false">生活</button>
+          <button class="filter-btn" type="button" data-filter="技术" aria-pressed="false">技术</button>
+          <button class="filter-btn" type="button" data-filter="阅读" aria-pressed="false">阅读</button>
+          <span class="filter-count" aria-live="polite">4 篇</span>
+        </div>
+
+        <div class="post-grid">
+          <article class="post-card reveal" data-tags="生活">
+            <a class="card-cover cover-slow" href="posts/slow-life.html" aria-label="阅读《把生活调成 0.75 倍速》">
+              <span class="cover-label"><span>生活 / 01</span><span>2026.11</span></span>
+              <span class="card-glyph" aria-hidden="true">慢</span>
+            </a>
+            <div class="card-body">
+              <div class="post-kicker">
+                <span>生活</span><span class="dot"></span><span class="muted">2026 年 11 月 18 日</span>
+              </div>
+              <h3><a href="posts/slow-life.html">把生活调成 0.75 倍速</a></h3>
+              <p class="card-excerpt">关掉大部分通知之后，一天并没有变长，但某些时刻终于重新变得完整了。</p>
+              <div class="card-foot">
+                <div class="post-meta"><span>6 分钟</span><span>随笔</span></div>
+                <span class="card-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post-card reveal" data-tags="技术" data-delay="1">
+            <a class="card-cover cover-code" href="posts/writing-system.html" aria-label="阅读《我如何搭建一个不折腾的写作系统》">
+              <span class="cover-label"><span>技术 / 02</span><span>2026.11</span></span>
+              <span class="card-glyph" aria-hidden="true">写</span>
+            </a>
+            <div class="card-body">
+              <div class="post-kicker">
+                <span>技术</span><span class="dot"></span><span class="muted">2026 年 11 月 9 日</span>
+              </div>
+              <h3><a href="posts/writing-system.html">我如何搭建一个不折腾的写作系统</a></h3>
+              <p class="card-excerpt">一个文件夹、一个编辑器、一条命令。把工具减到最少，把注意力还给文字本身。</p>
+              <div class="card-foot">
+                <div class="post-meta"><span>8 分钟</span><span>工具</span></div>
+                <span class="card-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post-card reveal" data-tags="生活" data-delay="2">
+            <a class="card-cover cover-city" href="posts/city-walk.html" aria-label="阅读《在城市的缝隙里散步》">
+              <span class="cover-label"><span>生活 / 03</span><span>2026.10</span></span>
+              <span class="card-glyph" aria-hidden="true">城</span>
+            </a>
+            <div class="card-body">
+              <div class="post-kicker">
+                <span>生活</span><span class="dot"></span><span class="muted">2026 年 10 月 27 日</span>
+              </div>
+              <h3><a href="posts/city-walk.html">在城市的缝隙里散步</a></h3>
+              <p class="card-excerpt">不走导航推荐的路，专挑地图上没有名字的小巷。城市会在这种时候露出另一张脸。</p>
+              <div class="card-foot">
+                <div class="post-meta"><span>5 分钟</span><span>城市</span></div>
+                <span class="card-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post-card reveal" data-tags="阅读" data-delay="3">
+            <a class="card-cover cover-book" href="posts/little-prince.html" aria-label="阅读《重读〈小王子〉：驯养是件麻烦的事》">
+              <span class="cover-label"><span>阅读 / 04</span><span>2026.10</span></span>
+              <span class="card-glyph" aria-hidden="true">读</span>
+            </a>
+            <div class="card-body">
+              <div class="post-kicker">
+                <span>阅读</span><span class="dot"></span><span class="muted">2026 年 10 月 12 日</span>
+              </div>
+              <h3><a href="posts/little-prince.html">重读《小王子》：驯养是件麻烦的事</a></h3>
+              <p class="card-excerpt">小时候读到的是童话，长大后再读，看到的全是关于建立联系的代价与温柔。</p>
+              <div class="card-foot">
+                <div class="post-meta"><span>7 分钟</span><span>读书笔记</span></div>
+                <span class="card-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-portrait reveal">
+          <div class="portrait-card">
+            <figure class="portrait-frame">
+              <img src="assets/avatar.png" alt="csy265的头像" width="480" height="600" loading="lazy">
+            </figure>
+            <div class="portrait-caption">
+              <strong>csy265</strong>
+              <span>开发者 / 写作者</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal" data-delay="1">
+          <p class="eyebrow">About</p>
+          <h2>你好，我是csy265。</h2>
+          <p class="lead">一个白天写代码、晚上写字的人。</p>
+          <p>
+            我在中国生活和工作，日常是开发者 / 写作者。这个博客没有固定的主题，大致会聊技术、阅读、城市散步，以及那些不适合发在朋友圈的碎碎念。
+          </p>
+          <p>
+            我相信好的代码和好的文字一样：克制、清楚，并且留一点呼吸的余地。如果这里某句话让你停下来想了三秒，那这个网站就值得存在。
+          </p>
+
+          <dl class="facts">
+            <div class="fact">
+              <dt>坐标</dt>
+              <dd>中国</dd>
+            </div>
+            <div class="fact">
+              <dt>职业</dt>
+              <dd>开发者 / 写作者</dd>
+            </div>
+            <div class="fact">
+              <dt>正在读</dt>
+              <dd>《小王子》</dd>
+            </div>
+            <div class="fact">
+              <dt>更新频率</dt>
+              <dd>每周一篇</dd>
+            </div>
+          </dl>
+
+          <ul class="social-list">
+            <li>
+              <a href="https://github.com/csy265" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <span class="handle">@csy265 ↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="about.html">
+                <span>更多关于我</span>
+                <span class="handle">About ↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-mark" aria-hidden="true">一页</div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> csy265 · 在安静处写字</p>
+        <p>由 <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a> 托管</p>
+        <a class="to-top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

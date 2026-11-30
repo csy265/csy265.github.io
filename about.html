@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于 — 一页</title>
+  <meta name="description" content="关于csy265，以及「一页」这个博客。">
+  <meta name="author" content="csy265">
+  <meta name="theme-color" content="#f5f0e6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("yiyue-theme");
+        if (!t) {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="一页 · 首页">
+        <span class="brand-mark" aria-hidden="true">一</span>
+        <span>
+          <span class="brand-name">一页</span>
+          <span class="brand-sub">One Page Journal</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="nav-link" href="index.html#writing">文章</a>
+        <a class="nav-link is-active" href="about.html">关于</a>
+        <a class="nav-link" href="https://github.com/csy265" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">About Me</p>
+        <h1>关于我，<br><em>以及这个网站。</em></h1>
+        <p class="lead">
+          你好，我是csy265，一个在中国生活的开发者 / 写作者。白天处理需求、写代码、和同事讨论方案；晚上读书、散步，偶尔写下一些不成体系的想法。
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap about-grid">
+        <div class="about-portrait reveal">
+          <div class="portrait-card">
+            <figure class="portrait-frame">
+              <img src="assets/avatar.png" alt="csy265的头像" width="480" height="600">
+            </figure>
+            <div class="portrait-caption">
+              <strong>csy265</strong>
+              <span>开发者 / 写作者</span>
+            </div>
+            <div class="now-block">
+              <p class="now-label">Now</p>
+              <ul>
+                <li>在写一本关于散步的小册子</li>
+                <li>重读《小王子》</li>
+                <li>学着把咖啡冲得更好喝</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal" data-delay="1">
+          <p class="eyebrow">Hello</p>
+          <h2>很高兴，你停在这里。</h2>
+          <p class="lead">这个博客叫「一页」，因为我想每次只写一页。</p>
+          <p>
+            我做过很多版个人网站。第一版用现成的模板，塞满了动画和插件；第二版追求极简，最后连导航都找不到；第三版搭了完整的后台，写了两篇文章就再也没登录过。
+          </p>
+          <p>
+            现在这一版是第四版。没有数据库，没有框架，没有需要维护的后台。它只是几个 HTML 文件，托管在 GitHub Pages 上，打开很快，改起来也很快。我终于可以把注意力从「维护网站」挪回到「写点什么」上。
+          </p>
+          <p>
+            这里的内容大致分三类：关于技术和工具的思考，读书笔记，以及城市散步时的一些观察。它们没有什么宏大的主题，但如果某句话让你停下来想了三秒，这个网站就值得存在。
+          </p>
+
+          <dl class="facts">
+            <div class="fact">
+              <dt>坐标</dt>
+              <dd>中国</dd>
+            </div>
+            <div class="fact">
+              <dt>职业</dt>
+              <dd>开发者 / 写作者</dd>
+            </div>
+            <div class="fact">
+              <dt>正在读</dt>
+              <dd>《小王子》</dd>
+            </div>
+            <div class="fact">
+              <dt>写作节奏</dt>
+              <dd>每周一篇，不追热点</dd>
+            </div>
+          </dl>
+
+          <ul class="social-list">
+            <li>
+              <a href="https://github.com/csy265" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <span class="handle">@csy265 ↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#writing">
+                <span>文章存档</span>
+                <span class="handle">Archive ↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Timeline</p>
+            <h2>几个坐标</h2>
+          </div>
+          <p class="section-note">不是履历，只是一些后来回看时，发现改变了方向的路口。</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div>
+              <h3>第一次写下「你好，世界」</h3>
+              <p>大学里误打误撞选了计算机课，从此开始和代码打交道。第一次让浏览器显示出自己写的一行字，兴奋了一整个下午。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div>
+              <h3>成为开发者 / 写作者</h3>
+              <p>开始做真正上线的产品，学会在需求、排期和代码质量之间找平衡。也第一次意识到，技术只是解决问题的一种方式，不是全部。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2024</div>
+            <div>
+              <h3>开始认真写字</h3>
+              <p>给自己定了一个小目标：每周写一篇，不求有人看，只求把想法说清楚。写着写着，发现这是整理脑子最有效的方式。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div>
+              <h3>「一页」上线</h3>
+              <p>把散落在各处的文章收拢到一起，做成这个简单的静态站点。希望它能安安静静地存在很久。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Principles</p>
+            <h2>我写东西的三条原则</h2>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="lead">一、写自己真正想过的事。</p>
+          <p>不追热点，不为了更新而更新。如果一件事我还没有想清楚，那就先不写。宁可一个月只有一篇，也不想制造连自己都不会重读的内容。</p>
+          <p class="lead">二、说人话。</p>
+          <p>少用术语，少绕弯子。如果一句话需要读两遍才能明白，那多半是我没想明白，而不是读者理解能力不够。</p>
+          <p class="lead">三、留一点余白。</p>
+          <p>不把话说满，不急着下结论。好的文字应该给读者留出呼吸和反驳的空间，也应该给未来的自己留出改变主意的余地。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-mark" aria-hidden="true">一页</div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> csy265 · 在安静处写字</p>
+        <p>由 <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a> 托管</p>
+        <a class="to-top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
